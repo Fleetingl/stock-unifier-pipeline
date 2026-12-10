@@ -1,0 +1,27 @@
+﻿# Scratch & temporary files
+Novo*.txt
+*.tmp
+*.bak
+warehouse_layout*.txt
+
+# Data files and state
+*.parquet
+*.csv
+*.xlsx
+*.log
+processed_dates.json
+Reports/
+scratch/
+quickshell/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
